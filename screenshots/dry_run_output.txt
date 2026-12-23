@@ -1,20 +1,18 @@
-The argument './scripts/Invoke-JMLProvisioning.ps1' is not recognized as the name of a script file. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[2026-12-24 02:06:16] Starting JML Provisioning Run | Mode: DRY-RUN (Simulation)
+Loaded 4 record(s) from ./data/mock_hr_feed.csv
 
-Usage: pwsh[.exe] [-Login] [[-File] <filePath> [args]]
-                  [-Command { - | <script-block> [-args <arg-array>]
-                                | <string> [<CommandParameters>] } ]
-                  [-CommandWithArgs <string> [<CommandParameters>]
-                  [-ConfigurationName <string>] [-ConfigurationFile <filePath>]
-                  [-CustomPipeName <string>] [-EncodedCommand <Base64EncodedCommand>]
-                  [-ExecutionPolicy <ExecutionPolicy>] [-InputFormat {Text | XML}]
-                  [-Interactive] [-MTA] [-NoExit] [-NoLogo] [-NonInteractive] [-NoProfile]
-                  [-NoProfileLoadTime] [-OutputFormat {Text | XML}]
-                  [-SettingsFile <filePath>] [-SSHServerMode] [-STA]
-                  [-Version] [-WindowStyle <style>]
-                  [-WorkingDirectory <directoryPath>]
+[JOINER/ACTIVE] jordan.lee@example-corp.onmicrosoft.com | Dept: Engineering | Title: Cloud Security Intern
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-Engineering-Standard
+[JOINER/ACTIVE] maya.patel@example-corp.onmicrosoft.com | Dept: Finance | Title: Financial Analyst
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-Finance-ReadOnly
+[LEAVER/TERMINATED] chris.nguyen@example-corp.onmicrosoft.com | Revoking access immediately
+  -> Disable account (AccountEnabled = false)
+  -> Revoke all active sign-in sessions
+  -> Remove from all RBAC security groups
+[JOINER/ACTIVE] sam.brooks@example-corp.onmicrosoft.com | Dept: Security | Title: IAM Analyst
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-IAM-Analysts
 
-       pwsh[.exe] -h | -Help | -? | /?
-
-PowerShell Online Help https://aka.ms/powershell-docs
-
-All parameters are case-insensitive.
+JML Provisioning Run Complete.
