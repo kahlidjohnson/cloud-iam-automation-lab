@@ -22,6 +22,6 @@ Automates the **Joiner-Mover-Leaver (JML)** identity lifecycle using synthetic H
 ## Status
 - [x] Repo initialized with SSH auth & security `.gitignore`
 - [x] Synthetic HR feed created
-- [ ] PowerShell JML provisioning script
+- [x] PowerShell JML provisioning script
 - [ ] Entra ID test run & sanitized screenshots
 - [ ] Architecture diagram (`docs/`)
