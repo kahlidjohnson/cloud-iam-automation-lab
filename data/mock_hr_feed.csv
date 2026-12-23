@@ -1,0 +1,5 @@
+EmployeeID,FirstName,LastName,Department,JobTitle,Status,ManagerEmail
+1001,Jordan,Lee,Engineering,Cloud Security Intern,Active,manager.eng@example.com
+1002,Maya,Patel,Finance,Financial Analyst,Active,manager.fin@example.com
+1003,Chris,Nguyen,IT,Service Desk Analyst,Terminated,manager.it@example.com
+1004,Sam,Brooks,Security,IAM Analyst,Active,manager.sec@example.com
