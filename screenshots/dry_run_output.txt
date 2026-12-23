@@ -1,0 +1,18 @@
+[2026-12-24 02:06:16] Starting JML Provisioning Run | Mode: DRY-RUN (Simulation)
+Loaded 4 record(s) from ./data/mock_hr_feed.csv
+
+[JOINER/ACTIVE] jordan.lee@example-corp.onmicrosoft.com | Dept: Engineering | Title: Cloud Security Intern
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-Engineering-Standard
+[JOINER/ACTIVE] maya.patel@example-corp.onmicrosoft.com | Dept: Finance | Title: Financial Analyst
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-Finance-ReadOnly
+[LEAVER/TERMINATED] chris.nguyen@example-corp.onmicrosoft.com | Revoking access immediately
+  -> Disable account (AccountEnabled = false)
+  -> Revoke all active sign-in sessions
+  -> Remove from all RBAC security groups
+[JOINER/ACTIVE] sam.brooks@example-corp.onmicrosoft.com | Dept: Security | Title: IAM Analyst
+  -> Ensure account exists and is enabled
+  -> Assign RBAC Group: SG-IAM-Analysts
+
+JML Provisioning Run Complete.
